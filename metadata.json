@@ -1,0 +1,10 @@
+{
+  "name": "Karotrec Albania Realtime GPS",
+  "description": "Premium real-time towing vehicle tracking and assistance client with automatic continuous mobile GPS synchronization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
